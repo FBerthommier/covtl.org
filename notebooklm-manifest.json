@@ -25,9 +25,9 @@
    "title": "COVTL pipeline - user manual (articulatory text-to-speech, polar targets, VocalTractLab 2.4)",
    "category": "manual",
    "format": "pdf",
-   "version": "1.2.4",
+   "version": "1.2.7",
    "license": "CC-BY-SA-4.0",
-   "last_modified": "2026-11-26",
+   "last_modified": "2026-12-14",
    "credit": "Built on VocalTractLab 2.4 by Peter Birkholz (vocaltractlab.de)"
   },
   {
@@ -64,9 +64,9 @@
    "title": "covtl-sandhi - cross-word sandhi rules guide (liaison, a/an, linking-r, raddoppiamento, enlace, encadeamento, Glottalversatz)",
    "category": "manual",
    "format": "pdf",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "license": "CC-BY-SA-4.0",
-   "last_modified": "2026-11-19"
+   "last_modified": "2026-12-14"
   },
   {
    "id": "manual_006",
@@ -76,9 +76,9 @@
    "title": "COVTL console - user manual (local lab web interface, polar display)",
    "category": "manual",
    "format": "pdf",
-   "version": "3.1.10",
+   "version": "3.1.15",
    "license": "CC-BY-SA-4.0",
-   "last_modified": "2026-11-19",
+   "last_modified": "2026-12-14",
    "credit": "Built on VocalTractLab 2.4 by Peter Birkholz (vocaltractlab.de)"
   },
   {
@@ -89,9 +89,9 @@
    "title": "COVTL console - technical manual (bridge, API, packaging, standalone bundles)",
    "category": "manual",
    "format": "pdf",
-   "version": "3.1.10",
+   "version": "3.1.15",
    "license": "CC-BY-SA-4.0",
-   "last_modified": "2026-11-19",
+   "last_modified": "2026-12-14",
    "credit": "Built on VocalTractLab 2.4 by Peter Birkholz (vocaltractlab.de)"
   },
   {
